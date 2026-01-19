@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Wish</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: 'Fredoka One', cursive; background:#fce4ec; overflow-x:hidden; color:#fff;}
+
+    /* Common for all pages */
+    .page {width:100vw; height:100vh; display:flex; justify-content:center; align-items:center; flex-direction:column; position:relative;}
+    .hidden {display:none;}
+    
+    /* Emoji animation */
+    .emoji {position:absolute; font-size:30px; animation:fall 5s linear infinite;}
+    @keyframes fall {
+        0% {top:-50px; transform:rotate(0deg);}
+        100% {top:110vh; transform:rotate(360deg);}
+    }
+
+    /* 1st page */
+    #page1 {background: linear-gradient(120deg, #ff9a9e, #fad0c4);}
+    #page1 h1 {font-size:5vw; color:#fff; text-shadow:2px 2px #ff4081;}
+    #page1 h2 {font-size:3vw; color:#fff; margin-top:20px; text-shadow:1px 1px #ff4081;}
+    
+    /* 2nd page */
+    #page2 {background:#ffb6b9; flex-wrap:wrap; display:flex; gap:20px; padding:50px;}
+    .box {flex:1 1 30%; min-width:200px; height:150px; background:#fff; display:flex; justify-content:center; align-items:center; font-size:2vw; font-weight:bold; color:#ff4081; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.2); text-align:center;}
+    
+    /* 3rd page */
+    #page3 {background: linear-gradient(135deg, #a18cd1, #fbc2eb); padding:40px; text-align:center;}
+    #page3 h1 {font-size:4vw; margin-bottom:20px; color:#fff; text-shadow:2px 2px #ff4081;}
+    #page3 p {font-size:2vw; color:#fff; line-height:1.5; margin-bottom:20px;}
+    #page3 button {padding:10px 20px; font-size:1.5vw; border:none; border-radius:10px; background:#ff4081; color:#fff; cursor:pointer;}
+
+</style>
+</head>
+<body>
+
+<!-- 1st Page -->
+<div id="page1" class="page">
+    <h1>HAPPY BIRTHDAY 🥳</h1>
+    <h2>SIDRA MEESNI 🥰</h2>
+</div>
+
+<!-- 2nd Page -->
+<div id="page2" class="page hidden">
+    <div class="box">HAPPY BIRTHDAY</div>
+    <div class="box">SIDRA MADAM</div>
+    <div class="box">YOUR PARTNER</div>
+    <div class="box">ADMIN HAMZA</div>
+    <div class="box">HOW WAS MY WISH?</div>
+    <div class="box">BIRTHDAY WISH</div>
+</div>
+
+<!-- 3rd Page -->
+<div id="page3" class="page hidden">
+    <h1>WISH FROM HAMZA 🥰</h1>
+    <p>HAPPY BIRTHDAY MY DEAR PARTNER! 🎉  
+    I HOPE YOU HAVE AN AMAZING DAY FILLED WITH JOY, LAUGHTER, AND EVERYTHING YOU LOVE.  
+    MAY ALLAH ALWAYS KEEP YOU HAPPY AND HEALTHY, AND MAY THIS YEAR BRING YOU LOTS OF SUCCESS AND FUN MOMENTS. 😎🥳  
+    ENJOY YOUR SPECIAL DAY TO THE FULLEST! 🎈</p>
+    <button onclick="alert('HAPPY BIRTHDAY SIDRA 🥰')">CLICK FOR MESSAGE</button>
+</div>
+
+<!-- Emojis -->
+<div class="emoji" style="left:10%;">🥰</div>
+<div class="emoji" style="left:25%;">🎉</div>
+<div class="emoji" style="left:40%;">🎈</div>
+<div class="emoji" style="left:55%;">🥳</div>
+<div class="emoji" style="left:70%;">💖</div>
+<div class="emoji" style="left:85%;">✨</div>
+
+<script>
+    // Auto page switch
+    setTimeout(()=>{document.getElementById('page1').classList.add('hidden'); document.getElementById('page2').classList.remove('hidden');}, 4000);
+    setTimeout(()=>{document.getElementById('page2').classList.add('hidden'); document.getElementById('page3').classList.remove('hidden');}, 9000);
+</script>
+
+</body>
+</html>
